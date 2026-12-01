@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2c3a91ae9a39c41cc8066f434122b354
+guid: cb1ce9c8133834e029e4b3b953ff1e4c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1814776504846305247
-    second: IMG_3145-removebg-preview_0
+      213: -6984304837234571527
+    second: Marseille-1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_3145-removebg-preview_0
+      name: Marseille-1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 500
-        height: 500
+        x: 135
+        y: 118
+        width: 807
+        height: 918
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fd7c616bd916f2910800000000000000
-      internalID: 1814776504846305247
+      spriteID: 9f6479541c3c21f90800000000000000
+      internalID: -6984304837234571527
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_3145-removebg-preview_0: 1814776504846305247
+      Marseille-1_0: -6984304837234571527
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

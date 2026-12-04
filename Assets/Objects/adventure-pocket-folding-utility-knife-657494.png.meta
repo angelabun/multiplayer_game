@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8573fb7f259d14130b54fa77ffb5e163
+guid: e4187808d2692449cbbca793c27cdd9e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2366464491320337123
-    second: IMG_3150-removebg-preview_0
+      213: -9002402322931415176
+    second: adventure-pocket-folding-utility-knife-657494_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_3150-removebg-preview_0
+      name: adventure-pocket-folding-utility-knife-657494_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 500
-        height: 500
+        x: 57
+        y: 98
+        width: 1384
+        height: 854
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3e269b2baee57d020800000000000000
-      internalID: 2366464491320337123
+      spriteID: 8778588b8ca011380800000000000000
+      internalID: -9002402322931415176
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_3150-removebg-preview_0: 2366464491320337123
+      adventure-pocket-folding-utility-knife-657494_0: -9002402322931415176
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5462e2aaa19b041e894a162124a6c8aa
+guid: f9d20bf715bff46ac89f8069c4479830
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2896356303721722487
-    second: IMG_3148-removebg-preview_0
+      213: 4167544008323739550
+    second: movie-theater-ticket-isolated-on-white-background-vector_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,12 +113,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_3148-removebg-preview_0
+      name: movie-theater-ticket-isolated-on-white-background-vector_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 500
+        x: 98
+        y: 264
+        width: 1205
         height: 500
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 98d04bd89431ec7d0800000000000000
-      internalID: -2896356303721722487
+      spriteID: e9fa1f9e13716d930800000000000000
+      internalID: 4167544008323739550
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_3148-removebg-preview_0: -2896356303721722487
+      movie-theater-ticket-isolated-on-white-background-vector_0: 4167544008323739550
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

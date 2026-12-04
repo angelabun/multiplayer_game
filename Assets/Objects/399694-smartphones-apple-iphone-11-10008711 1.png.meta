@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 980e2a32039974e4f8d1216d09fbb520
+guid: ead810900b682461886b7a98785141b1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3810927220655846573
-    second: IMG_3144-removebg-preview_0
+      213: 2612165808788356451
+    second: 399694-smartphones-apple-iphone-11-10008711 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_3144-removebg-preview_0
+      name: 399694-smartphones-apple-iphone-11-10008711 1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 500
-        height: 500
+        x: 193
+        y: 14
+        width: 210
+        height: 414
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: da4fe04bd1223e430800000000000000
-      internalID: 3810927220655846573
+      spriteID: 36d304796f6404420800000000000000
+      internalID: 2612165808788356451
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_3144-removebg-preview_0: 3810927220655846573
+      399694-smartphones-apple-iphone-11-10008711 1_0: 2612165808788356451
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
